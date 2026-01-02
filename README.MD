@@ -24,3 +24,7 @@ Automated API testing project focused on functional validations and negative sce
 ## How to run
 pip install -r requirements.txt
 pytest
+
+# Test Types
+- Positive cases
+- Negative cases
