@@ -1,41 +1,41 @@
-# Entornos virtuales
+# Virtual environments
 .vnv/
 venv/
 env/
 
-# Archivos de entorno
+# Environment files
 .env
 
-# Caché de pytest
+# Pytest cache
 .pytest_cache/
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Archivos de configuración de Python
+# Python configuration files
 *.pyc
 *.pyo
 *.pyd
 .Python
 
-# Archivos de entorno de Python
+# Python environment files
 .python-version
 
-# Archivos de configuración de VS Code
+# VS Code configuration files
 .vscode/
 
-# Archivos de configuración de PyCharm
+# PyCharm configuration files
 .idea/
 
-# Archivos de base de datos local
+# Local database files
 *.sqlite3
 *.db
 *.sql
 
-# Archivos de registro
+# Log files
 *.log
 
-# Archivos temporales
+# Temporary files
 *.tmp
 *.bak
 *.swp

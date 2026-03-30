@@ -7,9 +7,9 @@ def test_get_user():
     user = get_user(user_id)
     
     response = {
-        "id": user[0],
-        "name": user[1],
-        "email": user[2]
+        "id": user["id"],
+        "name": user["name"],
+        "email": user["email"]
     }
     
     validate(instance=response, schema=user_schema)
